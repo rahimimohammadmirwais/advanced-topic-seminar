@@ -1,0 +1,7 @@
+cluster_id,n_spots,region_label
+0,67,Adipose region
+1,96,Immune-enriched (lymphoid/myeloid; mixed)
+2,217,Immune-enriched (plasma-cell rich; mixed with epithelium)
+3,80,Tumour-enriched region
+4,113,Immune-enriched (antigen-presenting/T-cell; mixed with stroma and tumour)
+5,39,Normal-like breast gland (luminal/ductal)

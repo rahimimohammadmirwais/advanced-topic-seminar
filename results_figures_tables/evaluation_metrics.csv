@@ -1,0 +1,9 @@
+,value
+n_spots_with_reference,595.0
+ARI_clusters_vs_reference,0.322
+NMI_clusters_vs_reference,0.406
+ARI_broad_domains,0.532
+NMI_broad_domains,0.469
+spatial_coherence_observed,0.482
+spatial_coherence_permutation_mean,0.216
+silhouette_PCA20,-0.002
