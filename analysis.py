@@ -7,7 +7,7 @@ from PIL import Image
 from sklearn.metrics import adjusted_rand_score as ARI, normalized_mutual_info_score as NMI, silhouette_score
 from sklearn.neighbors import NearestNeighbors
 warnings.filterwarnings('ignore'); Image.MAX_IMAGE_PIXELS=None
-R='/home/claude/her2st/'; OUT='/home/claude/work/out/'; os.makedirs(OUT,exist_ok=True)
+R='her2st/'; OUT='results_figures_tables/'; os.makedirs(OUT,exist_ok=True)
 SEED=0; np.random.seed(SEED)
 plt.rcParams.update({'font.size':9,'axes.titlesize':10,'figure.dpi':110})
 
